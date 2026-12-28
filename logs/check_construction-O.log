@@ -1,0 +1,8 @@
+matching: n=1600 d=1 q=4 L=12: |I|=127439, pairs left 785 (Case 1: 0), last edges 744, added/(n^2/4) = 0.200
+paths of length 2: n=1600 d=2 q=5 L=8: |I|=101174, pairs left 5046 (Case 1: 0), last edges 4163, added/(n^2/4) = 0.165
+Heawood graphs: n=1600 d=3 q=7 L=4: |I|=63087, pairs left 47916 (Case 1: 46), last edges 24084, added/(n^2/4) = 0.136
+Petersen graphs: n=1600 d=3 q=5 L=8: |I|=85394, pairs left 18443 (Case 1: 0), last edges 12498, added/(n^2/4) = 0.153
+K_{3,3}: n=1600 d=3 q=5 L=8: |I|=86607, pairs left 16450 (Case 1: 0), last edges 11466, added/(n^2/4) = 0.153
+random, d = 4: n=1600 d=4 q=8 L=3: |I|=54263, pairs left 79878 (Case 1: 105), last edges 30241, added/(n^2/4) = 0.132
+random, d = 8: n=1600 d=8 q=11 L=1.6: |I|=31676, pairs left 282233 (Case 1: 1552), last edges 39836, added/(n^2/4) = 0.112
+OK check_construction
